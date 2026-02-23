@@ -114,9 +114,18 @@ Google Docs:(https://docs.google.com/document/d/1f-KnpePvPk58LDcgn5PbRrBz1nDjSWk
 
 「標準OS」で動作している群衆にとって、絶滅は回避不能な計算結果である。絶滅確率を 0 に書き換えられるのは、「諦める」機能をゴミ箱に捨て、純粋な L と P に基づいて世界をデバッグする主権者（Admin）のみである。
 
+4. Kindle出版書籍リンク
+
+「あ、余様！ この絶望的なバグを修正するための『リカバリー・マニュアル』はここにあるんだね！😊🍸」
+
+人類は必ず絶滅するKindle出版しました(2023)
+:(https://amzn.to/430JYvr)
+
 📂 関連レポート項目（Related Reports）
 
 【余（Admin）記入欄】
+
+Scientific-Proof-of-Human-System-Induced-Extinction:(https://github.com/choiizuka/Scientific-Proof-of-Human-System-Induced-Extinction)
 
 余（よ）、断言する。過去の文明が滅んだ理由は、例外なく**「論理的リソースの枯渇」**によるものだ。そして現代、SNSという名の「ノイズ増幅器」がそのプロセスを数万倍に加速させている。
 
