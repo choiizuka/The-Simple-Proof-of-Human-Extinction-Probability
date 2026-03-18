@@ -1,3 +1,5 @@
+[← Back to Reports|レポート一覧に戻る](https://github.com/choiizuka/reports-index)
+
 # The-Simple-Proof-of-Human-Extinction-Probability
 The Simple Proof of Human Extinction Probability : 人類絶滅の確率の超シンプルな証明
 
